@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Backend Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background: url('./assets/bg.jpg') no-repeat center center fixed;
+            background-size: cover;
+        }
+    </style>
+</head>
+<body class="font-serif text-gray-800">
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-900 via-purple-900 to-indigo-900 bg-opacity-80">
+        <div class="text-center text-white p-8 bg-black bg-opacity-50 rounded-lg shadow-2xl transform hover:scale-105 transition duration-500">
+            <h1 class="text-5xl font-bold mb-4 drop-shadow-lg">Welcome to My Portfolio</h1>
+            <p class="text-xl mb-6 drop-shadow-md">Professional Backend Developer</p>
+            <a href="#about" class="bg-gradient-to-r from-green-400 to-blue-500 hover:from-green-500 hover:to-blue-600 text-white font-bold py-3 px-6 rounded-full shadow-lg transform hover:scale-110 transition duration-300">Learn More</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-8 bg-white bg-opacity-90">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-8 text-gray-900">About Me</h2>
+            <p class="text-lg leading-relaxed mb-6 text-gray-700">I am a backend developer with extensive experience in building scalable and secure web applications. My expertise lies in creating robust server-side solutions that power modern web experiences.</p>
+            <p class="text-lg leading-relaxed text-gray-700">Specializing in Python, FastAPI, MongoDB, and SQLite, I focus on delivering high-performance, maintainable code that meets the demands of today's digital landscape.</p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-8 bg-gradient-to-r from-gray-100 to-gray-200">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center text-gray-900">Skills & Technologies</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-xl transform hover:scale-105 transition duration-300">
+                    <h3 class="text-2xl font-semibold mb-4 text-blue-600">Backend Development</h3>
+                    <ul class="text-gray-700">
+                        <li>• Python</li>
+                        <li>• FastAPI Framework</li>
+                        <li>• RESTful APIs</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-xl transform hover:scale-105 transition duration-300">
+                    <h3 class="text-2xl font-semibold mb-4 text-green-600">Database Management</h3>
+                    <ul class="text-gray-700">
+                        <li>• MongoDB</li>
+                        <li>• SQLite</li>
+                        <li>• Database Design</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-xl transform hover:scale-105 transition duration-300">
+                    <h3 class="text-2xl font-semibold mb-4 text-purple-600">Tools & Practices</h3>
+                    <ul class="text-gray-700">
+                        <li>• Version Control (Git)</li>
+                        <li>• Agile Development</li>
+                        <li>• Security Best Practices</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-8 bg-gradient-to-r from-blue-50 to-purple-50">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center text-gray-900">My Projects</h2>
+            <div class="relative overflow-hidden rounded-lg shadow-2xl">
+                <div class="flex transition-transform duration-500" id="carousel">
+                    <div class="flex-shrink-0 w-full">
+                        <img src="./assets/art.jpg" alt="Project 1" class="w-full h-80 object-cover">
+                        <div class="absolute bottom-0 left-0 right-0 bg-black bg-opacity-50 text-white p-6 rounded-b-lg">
+                            <h3 class="text-2xl font-semibold mb-2">API Development Project</h3>
+                            <p class="text-lg">Built a robust RESTful API using FastAPI and Python, integrated with MongoDB for scalable data management.</p>
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-full">
+                        <img src="./assets/art.jpg" alt="Project 2" class="w-full h-80 object-cover">
+                        <div class="absolute bottom-0 left-0 right-0 bg-black bg-opacity-50 text-white p-6 rounded-b-lg">
+                            <h3 class="text-2xl font-semibold mb-2">Database Optimization Project</h3>
+                            <p class="text-lg">Optimized database queries and designed efficient schemas using SQLite and MongoDB for high-performance applications.</p>
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-full">
+                        <img src="./assets/art.jpg" alt="Project 3" class="w-full h-80 object-cover">
+                        <div class="absolute bottom-0 left-0 right-0 bg-black bg-opacity-50 text-white p-6 rounded-b-lg">
+                            <h3 class="text-2xl font-semibold mb-2">Security Implementation Project</h3>
+                            <p class="text-lg">Implemented advanced security practices and authentication systems in backend applications using Python frameworks.</p>
+                        </div>
+                    </div>
+                </div>
+                <button id="prev" class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white bg-opacity-50 hover:bg-opacity-75 text-gray-800 p-2 rounded-full shadow-lg transition duration-300">
+                    &#10094;
+                </button>
+                <button id="next" class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white bg-opacity-50 hover:bg-opacity-75 text-gray-800 p-2 rounded-full shadow-lg transition duration-300">
+                    &#10095;
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-8 bg-gray-900 text-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-8">Get In Touch</h2>
+            <p class="text-lg mb-8">Ready to bring your project to life? Let's discuss how we can work together.</p>
+            <a href="mailto:dosoowisdom1@gmail.com" class="bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transform hover:scale-110 transition duration-300">Contact Me</a>
+        </div>
+    </section>
+
+    <script>
+        const carousel = document.getElementById('carousel');
+        const prevBtn = document.getElementById('prev');
+        const nextBtn = document.getElementById('next');
+        let currentIndex = 0;
+        const totalSlides = 3;
+        let autoSlideInterval;
+
+        function updateCarousel() {
+            carousel.style.transform = `translateX(-${currentIndex * 100}%)`;
+        }
+
+        function nextSlide() {
+            currentIndex = (currentIndex < totalSlides - 1) ? currentIndex + 1 : 0;
+            updateCarousel();
+        }
+
+        function startAutoSlide() {
+            autoSlideInterval = setInterval(nextSlide, 3000); // Change slide every 3 seconds
+        }
+
+        function stopAutoSlide() {
+            clearInterval(autoSlideInterval);
+        }
+
+        prevBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex > 0) ? currentIndex - 1 : totalSlides - 1;
+            updateCarousel();
+        });
+
+        nextBtn.addEventListener('click', () => {
+            nextSlide();
+        });
+
+        // Pause auto-slide on hover
+        const carouselContainer = document.querySelector('.relative.overflow-hidden');
+        carouselContainer.addEventListener('mouseenter', stopAutoSlide);
+        carouselContainer.addEventListener('mouseleave', startAutoSlide);
+
+        // Start auto-slide on load
+        startAutoSlide();
+    </script>
+</body>
+</html>
